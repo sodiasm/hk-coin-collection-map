@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-10-19",
+  "updated_at": "2026-12-09",
   "points": {
     "北區|上水智明街(近育賢學校)": {
       "lat": 22.3145889,
@@ -2652,6 +2652,356 @@
       "location_en_query_candidates": [
         "大角咀埃華街11號路旁停車處",
         "大角咀埃華街11號路旁停車處, Hong Kong"
+      ]
+    },
+    "東區|鰂魚涌基利坊(南豐新邨停車場與逸樺園2座之間)": {
+      "lat": null,
+      "lng": null,
+      "label": "鰂魚涌基利坊 (南豐新邨停車場與逸樺園2座之 間)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "鰂魚涌基利坊",
+        "鰂魚涌基利坊, Hong Kong"
+      ]
+    },
+    "北區|粉嶺和滿街御庭軒門外路旁停車處": {
+      "lat": null,
+      "lng": null,
+      "label": "粉嶺和滿街御庭軒門外路旁停車 處",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "粉嶺和滿街御庭軒門外路旁停車 處",
+        "粉嶺和滿街御庭軒門外路旁停車 處, Hong Kong"
+      ]
+    },
+    "油尖旺區|大角咀詩歌舞街路旁停車處(聖芳濟書院及亮賢居之間)(1月23日星期六服務時間至中午12時)": {
+      "lat": null,
+      "lng": null,
+      "label": "大角咀詩歌舞街路旁停車處 (聖芳濟書院及亮賢居之間) (1月23日星期六服務時間至中午 12 時)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "大角咀詩歌舞街路旁停車處",
+        "大角咀詩歌舞街路旁停車處, Hong Kong"
+      ]
+    },
+    "大埔區|大埔富善邨善美樓": {
+      "lat": null,
+      "lng": null,
+      "label": "大埔富善邨善美樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "大埔富善邨善美樓",
+        "大埔富善邨善美樓, Hong Kong"
+      ]
+    },
+    "荃灣區|荃灣梨木樹邨健樹樓側車位": {
+      "lat": null,
+      "lng": null,
+      "label": "荃灣梨木樹邨健樹樓側車位",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "荃灣梨木樹邨健樹樓側車位",
+        "荃灣梨木樹邨健樹樓側車位, Hong Kong"
+      ]
+    },
+    "黃大仙區|樂富橫頭磡邨宏暉樓": {
+      "lat": null,
+      "lng": null,
+      "label": "樂富橫頭磡邨宏暉樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "樂富橫頭磡邨宏暉樓",
+        "樂富橫頭磡邨宏暉樓, Hong Kong"
+      ]
+    },
+    "黃大仙區|慈雲山慈正邨正旭樓側(近慈正邨服務設施大樓)": {
+      "lat": null,
+      "lng": null,
+      "label": "慈雲山慈正邨正旭樓側 (近慈正邨服務設施大樓)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "慈雲山慈正邨正旭樓側",
+        "慈雲山慈正邨正旭樓側, Hong Kong"
+      ]
+    },
+    "九龍城區|紅磡海逸豪園第九座入口側": {
+      "lat": null,
+      "lng": null,
+      "label": "紅磡海逸豪園第九座入口側",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "紅磡海逸豪園第九座入口側",
+        "紅磡海逸豪園第九座入口側, Hong Kong"
+      ]
+    },
+    "九龍城區|紅磡黃埔花園船景街(船側)": {
+      "lat": null,
+      "lng": null,
+      "label": "紅磡黃埔花園船景街 (船側)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "紅磡黃埔花園船景街",
+        "紅磡黃埔花園船景街, Hong Kong"
+      ]
+    },
+    "觀塘區|藍田康雅苑(荔雅閣對出車路)": {
+      "lat": null,
+      "lng": null,
+      "label": "藍田康雅苑 (荔雅閣對出車路)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "藍田康雅苑",
+        "藍田康雅苑, Hong Kong"
+      ]
+    },
+    "深水埗區|深水埗海麗邨海信樓": {
+      "lat": null,
+      "lng": null,
+      "label": "深水埗海麗邨海信樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "深水埗海麗邨海信樓",
+        "深水埗海麗邨海信樓, Hong Kong"
+      ]
+    },
+    "深水埗區|深水埗南昌邨昌逸樓與昌遜樓之間空地": {
+      "lat": null,
+      "lng": null,
+      "label": "深水埗南昌邨昌逸樓與昌遜樓之 間空地",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "深水埗南昌邨昌逸樓與昌遜樓之 間空地",
+        "深水埗南昌邨昌逸樓與昌遜樓之 間空地, Hong Kong"
+      ]
+    },
+    "屯門區|屯門兆禧苑順禧閣": {
+      "lat": null,
+      "lng": null,
+      "label": "屯門兆禧苑順禧閣",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "屯門兆禧苑順禧閣",
+        "屯門兆禧苑順禧閣, Hong Kong"
+      ]
+    },
+    "屯門區|屯門富健花園第四座": {
+      "lat": null,
+      "lng": null,
+      "label": "屯門富健花園第四座",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "屯門富健花園第四座",
+        "屯門富健花園第四座, Hong Kong"
+      ]
+    },
+    "南區|黃竹坑深灣碼頭徑路旁停車處(深灣道休憩處對出)": {
+      "lat": null,
+      "lng": null,
+      "label": "黃竹坑深灣碼頭徑路旁停車處 (深灣道休憩處對出)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "黃竹坑深灣碼頭徑路旁停車處",
+        "黃竹坑深灣碼頭徑路旁停車處, Hong Kong"
+      ]
+    },
+    "深水埗區|深水埗海壇街201-210號路旁(愛海頌側)": {
+      "lat": null,
+      "lng": null,
+      "label": "深水埗海壇街201-210號路旁 (愛海頌側)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "深水埗海壇街201-210號路旁",
+        "深水埗海壇街201-210號路旁, Hong Kong"
+      ]
+    },
+    "深水埗區|長沙灣幸福邨福日樓": {
+      "lat": null,
+      "lng": null,
+      "label": "長沙灣幸福邨福日樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "長沙灣幸福邨福日樓",
+        "長沙灣幸福邨福日樓, Hong Kong"
+      ]
+    },
+    "灣仔區|跑馬地黃泥涌道53號路旁停車處": {
+      "lat": null,
+      "lng": null,
+      "label": "跑馬地黃泥涌道53號路旁停車 處",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "跑馬地黃泥涌道53號路旁停車 處",
+        "跑馬地黃泥涌道53號路旁停車 處, Hong Kong"
+      ]
+    },
+    "沙田區|沙田第一城寶城街避車處(沙田第一城第31座對面)": {
+      "lat": null,
+      "lng": null,
+      "label": "沙田第一城寶城街避車處 (沙田第一城第31座對面)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "沙田第一城寶城街避車處",
+        "沙田第一城寶城街避車處, Hong Kong"
+      ]
+    },
+    "元朗區|元朗加州花園商場車輛候車處(近行人路)": {
+      "lat": null,
+      "lng": null,
+      "label": "元朗加州花園商場車輛候車處 (近行人路)",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "元朗加州花園商場車輛候車處",
+        "元朗加州花園商場車輛候車處, Hong Kong"
+      ]
+    },
+    "元朗區|元朗朗善邨善良樓對出空地": {
+      "lat": null,
+      "lng": null,
+      "label": "元朗朗善邨善良樓對出空地",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "元朗朗善邨善良樓對出空地",
+        "元朗朗善邨善良樓對出空地, Hong Kong"
+      ]
+    },
+    "葵青區|葵涌葵興邨興樂樓": {
+      "lat": null,
+      "lng": null,
+      "label": "葵涌葵興邨興樂樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "葵涌葵興邨興樂樓",
+        "葵涌葵興邨興樂樓, Hong Kong"
+      ]
+    },
+    "葵青區|葵涌麗瑤邨富瑤樓": {
+      "lat": null,
+      "lng": null,
+      "label": "葵涌麗瑤邨富瑤樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "葵涌麗瑤邨富瑤樓",
+        "葵涌麗瑤邨富瑤樓, Hong Kong"
+      ]
+    },
+    "屯門區|屯門兆安苑定海閣外空地": {
+      "lat": null,
+      "lng": null,
+      "label": "屯門兆安苑定海閣外空地",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "屯門兆安苑定海閣外空地",
+        "屯門兆安苑定海閣外空地, Hong Kong"
+      ]
+    },
+    "屯門區|屯門良景邨良智樓": {
+      "lat": null,
+      "lng": null,
+      "label": "屯門良景邨良智樓",
+      "source": "nominatim",
+      "status": "pending",
+      "district_en": null,
+      "location_en_raw": null,
+      "location_en_core": null,
+      "location_en_query_candidates": [
+        "屯門良景邨良智樓",
+        "屯門良景邨良智樓, Hong Kong"
       ]
     }
   }
